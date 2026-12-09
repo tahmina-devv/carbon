@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-forest: #285337;
+  --color-impact-green: #B4E33F;
+  --color-soft-ash: #D9D9D9;
+  --color-carbon-grey: #343434;
+  --color-warm-off-white: #F7F7F4;
+
+  --color-primary: #285337;
+  --color-on-primary: #F7F7F4;
+  --color-accent: #B4E33F;
+  --color-on-accent: #285337;
+  --color-surface: #F7F7F4;
+  --color-on-surface: #343434;
+  --color-surface-container: #F1F1EE;
+  --color-surface-elevated: #FFFFFF;
+  --color-on-surface-variant: #5D5F5D;
+  --color-outline: #D9D9D9;
+  --color-outline-strong: #767775;
+  --color-dark-surface: #285337;
+  --color-on-dark-surface: #F7F7F4;
+  --color-dark-surface-container: #244F34;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-title: "Manrope", sans-serif;
+  --font-body: "Manrope", sans-serif;
+  --font-label: "Manrope", sans-serif;
+
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-DEFAULT: 6px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color: var(--color-on-surface);
+    background-color: var(--color-surface);
+    font-family: var(--font-body);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
