@@ -87,12 +87,7 @@ export function TeamView({
             {members.map((m) => (
               <tr key={m.id} className="hover:bg-surface transition-colors">
                 <td className="py-4 px-4">
-                  <div className="flex items-center gap-3">
-                    <div className="w-8 h-8 rounded-sm bg-surface-container border border-outline text-on-surface flex items-center justify-center font-label text-[12px] font-semibold shrink-0">
-                      {m.initials}
-                    </div>
-                    <span className="font-body text-[15px] font-medium text-on-surface">{m.name}</span>
-                  </div>
+                  <span className="font-body text-[15px] font-medium text-on-surface">{m.name}</span>
                 </td>
                 <td className="py-4 px-4 font-body text-[14px] text-on-surface-variant">{m.role}</td>
                 <td className="py-4 px-4 font-body text-[13px] text-on-surface-variant">{m.email}</td>

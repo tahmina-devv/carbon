@@ -271,7 +271,7 @@ export function WorkspaceShell({
               >
                 <Search className="w-4 h-4 shrink-0" aria-hidden="true" />
                 <span className="hidden sm:inline">Search projects or transactions...</span>
-                <span className="font-label text-[11px] font-medium text-on-surface-variant/80">
+                <span className="hidden md:inline font-label text-[11px] font-medium text-on-surface-variant/80">
                   ⌘K
                 </span>
               </button>
